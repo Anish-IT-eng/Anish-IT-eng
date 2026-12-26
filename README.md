@@ -21,7 +21,7 @@ A research-oriented fraud detection system exploring **when a model should adapt
 **Focus:** adaptive ML · drift detection · delayed feedback · model evaluation  
 **Stack:** Python · XGBoost · River · FastAPI · Streamlit · MLflow
 
-[Explore the repository](https://github.com/Anish-IT-eng/AdaptGuard-AI-Drift-Aware-Fraud-Detection)
+[Explore the repository](https://github.com/Anish-IT-eng/AdaptGuard-AI-Drift-Aware-Adaptive-Fraud-Detection)
 
 ### 02 · IndicRAG — Cross-Lingual Document Question Answering
 
@@ -30,6 +30,7 @@ A local-first RAG application for asking questions over academic and institution
 - Combines BM25 and multilingual dense retrieval with Reciprocal Rank Fusion.
 - Adds adaptive reranking and bounded multi-hop retrieval.
 - Emphasizes citation checks, claim grounding, and abstention when evidence is insufficient.
+- A 240-query audit exposed weak Devanagari Hindi retrieval; adaptive routing raised Hit@5 from 4.4% to 8.9%, leaving this an open problem.
 
 **Focus:** NLP · multilingual retrieval · RAG · evidence-grounded generation  
 **Stack:** Python · FastAPI · Sentence Transformers · Ollama · SQLite
@@ -41,7 +42,7 @@ A local-first RAG application for asking questions over academic and institution
 A visual retrieval system that finds similar footwear products from image content rather than relying only on text queries.
 
 - Extracts 2,048-dimensional, L2-normalized image embeddings with ResNet50.
-- Uses triplet-loss metric learning and product-aware dataset splits.
+- Uses triplet-loss metric learning; retraining the served model on product-grouped splits is pending.
 - Supports similarity search through FAISS, with a NumPy fallback.
 
 **Focus:** computer vision · metric learning · image embeddings · visual retrieval  
