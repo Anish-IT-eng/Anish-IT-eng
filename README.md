@@ -46,7 +46,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Anish-IT-eng/AdaptGuard-AI-Drift-Aware-Adaptive-Fraud-Detection"><strong>01 / ADAPTG UARD AI ↗</strong></a>
+      <a href="https://github.com/Anish-IT-eng/AdaptGuard-AI-Drift-Aware-Adaptive-Fraud-Detection"><strong>01 / ADAPTGUARD AI ↗</strong></a>
       <h3>When transaction behaviour changes, when should a model adapt?</h3>
       A drift-aware fraud-detection research system built around delayed labels and selective model updates.
       <br/><br/>
