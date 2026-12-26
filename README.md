@@ -1,129 +1,70 @@
-<!-- Profile README for github.com/Anish-IT-eng -->
+# Anish Nadendla
 
-<h1 align="center">Hi, I'm Anish Nadendla 👋</h1>
-<h3 align="center">AI/ML Engineering Student · Machine Learning · NLP · Generative AI</h3>
+**AI/ML Engineering Student · Machine Learning · NLP · Generative AI**
 
-<p align="center">
-  <a href="https://linkedin.com/in/anishnadendla/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/Anish-IT-eng"><img src="https://img.shields.io/badge/GitHub-Anish--IT--eng-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-</p>
+B.Tech student graduating in **2028** with a focus on building and evaluating practical AI systems. My project work spans adaptive machine learning, cross-lingual retrieval-augmented generation, and image-based product retrieval.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/B.Tech-2028-2563EB?style=flat-square" alt="B.Tech 2028">
-  <img src="https://img.shields.io/badge/CGPA-8.63-16A34A?style=flat-square" alt="CGPA 8.63">
-  <img src="https://img.shields.io/badge/Focus-AI%20%2F%20ML-7C3AED?style=flat-square" alt="AI ML">
-</p>
+[GitHub](https://github.com/Anish-IT-eng) · [LinkedIn](https://linkedin.com/in/anishnadendla/)
 
 ---
 
-## 🚀 About Me
+## Engineering Focus
 
-I'm a B.Tech student graduating in **2028**, interested in building practical and reliable AI systems. I learn by designing, implementing, and evaluating projects across machine learning, multilingual NLP, retrieval-augmented generation, and visual search.
+- **Machine Learning:** model development, data preprocessing, model evaluation, drift monitoring
+- **Deep Learning:** representation learning, metric learning, neural-network-based retrieval
+- **Language AI:** NLP, LLM applications, retrieval-augmented generation, evidence-grounded generation
+- **Reliable systems:** reproducible experiments, evaluation pipelines, API development, fallback design
 
-- 🧠 Exploring **Machine Learning, Deep Learning, NLP, and Generative AI**
-- 🔎 Interested in **LLM applications, RAG, model evaluation, and ML reliability**
-- 🛠️ Building research-oriented projects with measurable evaluation and documented limitations
-- 🤝 Open to meaningful technical discussions, collaboration, and early-career opportunities
+## Selected Projects
 
----
+### [AdaptGuard AI — Drift-Aware Adaptive Fraud Detection](https://github.com/Anish-IT-eng/AdaptGuard-AI-Drift-Aware-Adaptive-Fraud-Detection)
 
-## 🧪 Featured Projects
+A research-oriented fraud-detection system investigating selective model adaptation under evolving transaction distributions and delayed labels.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ AdaptGuard AI</h3>
-      <p><b>Drift-Aware Adaptive Fraud Detection</b></p>
-      <p>Investigates selective model adaptation for fraud detection under changing transaction distributions and delayed labels.</p>
-      <ul>
-        <li>Three-channel drift and performance monitoring</li>
-        <li>PSI, KS, MMD, ADWIN, and Page-Hinkley</li>
-        <li>XGBoost champion–challenger evaluation</li>
-        <li>Promotion gates using PR-AUC, recall, FPR, and latency</li>
-      </ul>
-      <p><sub>Python · XGBoost · River · FastAPI · Streamlit · MLflow</sub></p>
-      <a href="https://github.com/Anish-IT-eng/AdaptGuard-AI-Drift-Aware-Adaptive-Fraud-Detection"><b>Explore repository →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 IndicRAG</h3>
-      <p><b>Evidence-Grounded Cross-Lingual QA</b></p>
-      <p>A local-first RAG application for asking questions about academic documents across multiple languages and scripts.</p>
-      <ul>
-        <li>English, Hindi, Romanized Hindi, and Hinglish</li>
-        <li>BM25 + multilingual dense retrieval + RRF</li>
-        <li>Local Qwen 2.5 3B inference through Ollama</li>
-        <li>Citation validation and deterministic abstention</li>
-      </ul>
-      <p><sub>Python · FastAPI · SQLite · Sentence Transformers · Ollama</sub></p>
-      <a href="https://github.com/Anish-IT-eng/IndicRAG"><b>Explore repository →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🖼️ VisualFind</h3>
-      <p><b>Deep-Learning-Based Visual Product Search</b></p>
-      <p>Explores image-based product retrieval using ResNet50 embeddings, metric learning, and similarity ranking.</p>
-      <ul>
-        <li>2,048-dimensional L2-normalized image embeddings</li>
-        <li>Triplet-loss experiments and product-aware data splitting</li>
-        <li>FAISS similarity search with a NumPy fallback</li>
-        <li>Retrieval evaluation using Recall@K, Precision@K, mAP@10, and NDCG@10</li>
-      </ul>
-      <p><sub>Python · PyTorch · ResNet50 · FastAPI · FAISS · React</sub></p>
-      <a href="https://github.com/Anish-IT-eng/Image-based-Product-Search"><b>Explore repository →</b></a>
-      <p><sub>Current documented scope: Boots/Ankle dataset category; newer GPU experiments remain pending.</sub></p>
-    </td>
-  </tr>
-</table>
+- Combines data-drift, prediction-drift, and delayed performance monitoring.
+- Uses statistical drift tests and streaming detectors, including PSI, KS, MMD, ADWIN, and Page-Hinkley.
+- Evaluates candidate models through a Champion–Challenger process with promotion gates and rollback safeguards.
+- **Stack:** Python, XGBoost, River, FastAPI, Streamlit, MLflow.
+
+### [IndicRAG — Evidence-Grounded Cross-Lingual QA](https://github.com/Anish-IT-eng/IndicRAG)
+
+A local-first RAG application for querying academic documents across English, Hindi, Romanized Hindi, and Hinglish.
+
+- Combines BM25 and multilingual dense retrieval using Reciprocal Rank Fusion.
+- Uses bounded multi-hop reasoning and source-level citation validation.
+- Runs local language-model inference through Ollama and supports abstention when evidence is insufficient.
+- **Stack:** Python, FastAPI, SQLite, Sentence Transformers, Ollama.
+
+### [VisualFind — Image-Based Product Search](https://github.com/Anish-IT-eng/Image-based-Product-Search)
+
+An image-retrieval system that finds visually similar footwear products from an uploaded image.
+
+- Builds 2,048-dimensional image embeddings and ranks candidates using similarity search.
+- Uses product-aware dataset splitting to reduce train/validation/test leakage.
+- Supports FAISS retrieval with an exact NumPy fallback.
+- **Stack:** Python, PyTorch, ResNet50, FastAPI, FAISS, React.
 
 ---
 
-## 🧰 Technical Skills
+## Technical Skills
 
-**Languages**
+| Area | Skills |
+|---|---|
+| Programming | Python, Java, SQL |
+| Machine Learning | Machine Learning, Deep Learning, Data Preprocessing, Model Evaluation |
+| Language AI | NLP, Generative AI, LLMs, RAG |
+| Engineering Tools | scikit-learn, XGBoost, River, FastAPI, Streamlit, MLflow, SQLite, Ollama, Git |
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
-</p>
+## Education
 
-**AI / ML**
-
-<p>
-  <img src="https://img.shields.io/badge/Machine%20Learning-2563EB?style=flat-square" alt="Machine Learning">
-  <img src="https://img.shields.io/badge/Deep%20Learning-7C3AED?style=flat-square" alt="Deep Learning">
-  <img src="https://img.shields.io/badge/NLP-0F766E?style=flat-square" alt="NLP">
-  <img src="https://img.shields.io/badge/Generative%20AI-9333EA?style=flat-square" alt="Generative AI">
-  <img src="https://img.shields.io/badge/RAG-0891B2?style=flat-square" alt="RAG">
-  <img src="https://img.shields.io/badge/LLM%20Applications-475569?style=flat-square" alt="LLM Applications">
-</p>
-
-**Frameworks & Tools**
-
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow">
-</p>
-
----
-
-## 🎓 Education
-
-**Bachelor of Technology (B.Tech)** · Expected 2028  
+**Bachelor of Technology (B.Tech)** · Expected graduation: **2028**  
 **CGPA:** 8.63
 
----
+## Professional Interests
 
-## 📫 Let's Connect
+AI/ML engineering, machine learning reliability, NLP, retrieval systems, and evaluation of LLM-powered applications.
 
-I'm happy to connect with engineers, researchers, and students working on AI/ML, NLP, and LLM applications.
+## Contact
 
 - **LinkedIn:** [linkedin.com/in/anishnadendla](https://linkedin.com/in/anishnadendla/)
 - **GitHub:** [github.com/Anish-IT-eng](https://github.com/Anish-IT-eng)
-
-<p align="center"><i>Building, evaluating, and improving intelligent systems — one project at a time.</i></p>
