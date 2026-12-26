@@ -1,167 +1,129 @@
-# Anish Nadendla
+<!-- Profile README for github.com/Anish-IT-eng -->
 
-**AI/ML Engineering Student | Machine Learning · NLP · Generative AI**
+<h1 align="center">Hi, I'm Anish Nadendla 👋</h1>
+<h3 align="center">AI/ML Engineering Student · Machine Learning · NLP · Generative AI</h3>
 
-I build and investigate machine-learning systems that address practical challenges in model reliability, information retrieval, and intelligent applications. My current work focuses on drift-aware fraud detection, multilingual retrieval-augmented question answering, and deep-learning-based visual search.
+<p align="center">
+  <a href="https://linkedin.com/in/anishnadendla/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/Anish-IT-eng"><img src="https://img.shields.io/badge/GitHub-Anish--IT--eng-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
 
-I am a B.Tech student graduating in **2028**, with a CGPA of **8.63**, developing hands-on experience through research-oriented engineering projects and experimental system implementations.
-
-[GitHub](https://github.com/Anish-IT-eng) · [LinkedIn](https://linkedin.com/in/anishnadendla/)
-
----
-
-## Engineering Focus
-
-My work is centered on building AI systems with an emphasis on measurable behavior, reliable retrieval, and technically explainable design decisions.
-
-- **Adaptive Machine Learning:** Investigating data drift, concept drift, delayed feedback, and controlled model adaptation.
-- **ML Reliability and Evaluation:** Designing evaluation workflows that consider model performance, false positives, latency, and deployment safeguards.
-- **Multilingual NLP:** Developing retrieval and question-answering workflows for English, Hindi, Romanized Hindi, and code-mixed queries.
-- **Generative AI and RAG:** Building evidence-grounded applications with local language models, hybrid retrieval, and citation validation.
-- **Visual Retrieval:** Applying deep-learning embeddings and metric learning to image-based product discovery.
+<p align="center">
+  <img src="https://img.shields.io/badge/B.Tech-2028-2563EB?style=flat-square" alt="B.Tech 2028">
+  <img src="https://img.shields.io/badge/CGPA-8.63-16A34A?style=flat-square" alt="CGPA 8.63">
+  <img src="https://img.shields.io/badge/Focus-AI%20%2F%20ML-7C3AED?style=flat-square" alt="AI ML">
+</p>
 
 ---
 
-## Featured Engineering Projects
+## 🚀 About Me
 
-### 1. AdaptGuard AI — Drift-Aware Adaptive Fraud Detection
+I'm a B.Tech student graduating in **2028**, interested in building practical and reliable AI systems. I learn by designing, implementing, and evaluating projects across machine learning, multilingual NLP, retrieval-augmented generation, and visual search.
 
-**Research:** Drift-Aware Adaptive Fraud Detection Under Evolving Transaction Distributions
-
-[Repository](https://github.com/Anish-IT-eng/AdaptGuard-AI-Drift-Aware-Adaptive-Fraud-Detection)
-
-**Problem**
-
-Fraud-detection models operate on transaction streams whose distributions can change over time. Delayed ground-truth labels make immediate performance monitoring difficult, while indiscriminate retraining can introduce unnecessary updates or harmful model behavior.
-
-**Engineering approach**
-
-AdaptGuard AI investigates selective model adaptation using multiple drift signals, delayed-label monitoring, and controlled candidate-model evaluation.
-
-**Architecture and technical highlights**
-
-- Three-channel monitoring for data drift, prediction drift, and delayed-label performance drift.
-- Statistical drift measures including PSI, Kolmogorov–Smirnov tests, and Maximum Mean Discrepancy.
-- ADWIN and Page-Hinkley monitoring for performance changes when labels become available.
-- XGBoost-based champion and challenger models.
-- A validation gate that evaluates PR-AUC, recall, false-positive rate, and latency before model promotion.
-- Model lifecycle tracking with candidate rejection and rollback mechanisms.
-
-**Evaluation evidence**
-
-The repository documents chronological prequential experiments comparing static, periodic-retraining, always-online, and selective-adaptation baselines. Its benchmark documentation includes a 60,342-transaction evaluation stream and reports experiment-specific results.
-
-**Implementation status:** Research-oriented implementation with documented experiments, a FastAPI service, and a Streamlit monitoring dashboard. Results should be interpreted within the repository's simulated evaluation environment rather than as evidence of production deployment.
-
-**Technologies:** Python, XGBoost, scikit-learn, NumPy, Pandas, River, FastAPI, Streamlit, MLflow, Pytest.
+- 🧠 Exploring **Machine Learning, Deep Learning, NLP, and Generative AI**
+- 🔎 Interested in **LLM applications, RAG, model evaluation, and ML reliability**
+- 🛠️ Building research-oriented projects with measurable evaluation and documented limitations
+- 🤝 Open to meaningful technical discussions, collaboration, and early-career opportunities
 
 ---
 
-### 2. IndicRAG — Evidence-Grounded Cross-Lingual Question Answering
+## 🧪 Featured Projects
 
-**Research:** Evidence-Grounded Cross-Lingual Question Answering for Academic Documents
-
-[Repository](https://github.com/Anish-IT-eng/IndicRAG)
-
-**Problem**
-
-Academic regulations and institutional policies are distributed across lengthy PDF documents, tables, and interdependent clauses. Finding reliable answers becomes more difficult when users ask questions in different languages or scripts.
-
-**Engineering approach**
-
-IndicRAG is a local-first retrieval-augmented question-answering application designed to retrieve relevant document evidence and generate answers with verifiable page-level citations.
-
-**Architecture and technical highlights**
-
-- Supports English, Hindi, Romanized Hindi, and code-mixed Hinglish queries.
-- Combines BM25 lexical retrieval with multilingual dense embeddings.
-- Uses Reciprocal Rank Fusion to combine retrieval results.
-- Implements bounded multi-hop reasoning over document relationships.
-- Uses local Ollama inference with Qwen 2.5 3B.
-- Validates generated citations against retrieved document passages.
-- Uses deterministic abstention when sufficient supporting evidence is unavailable.
-- Provides a FastAPI backend and browser-based interface.
-
-**Evaluation evidence**
-
-The repository documents retrieval-baseline comparisons and a cross-lingual evaluation involving 240 queries across four language categories. It also reports citation accuracy and abstention measurements.
-
-**Implementation status and limitations:** The application is designed for local execution. Institutional PDF files are excluded from version control and must be supplied locally or uploaded. CPU-based LLM generation has significant latency, and the repository documents remaining cross-lingual retrieval limitations. Client-supplied user identifiers are not equivalent to production authentication.
-
-**Technologies:** Python, FastAPI, SQLite, BM25, Sentence Transformers, NumPy, FAISS, Ollama, Pytest.
-
----
-
-### 3. VisualFind — Deep-Learning-Based Visual Product Search
-
-[Repository](https://github.com/Anish-IT-eng/Image-based-Product-Search)
-
-**Problem**
-
-Text-based product search can be insufficient when a user has an image of the product they want but cannot describe its visual characteristics accurately.
-
-**Engineering approach**
-
-VisualFind explores image-based product retrieval using deep feature extraction, metric learning, and similarity-based ranking.
-
-**Architecture and technical highlights**
-
-- Uses a ResNet50 backbone initialized with ImageNet weights.
-- Extracts 2,048-dimensional, L2-normalized image embeddings.
-- Investigates metric learning using triplet loss.
-- Implements product-aware dataset grouping to reduce train/validation/test leakage.
-- Supports FAISS inner-product search and an exact NumPy fallback.
-- Provides a FastAPI search backend and React-based interface.
-
-**Evaluation evidence**
-
-The repository documents retrieval evaluation using Recall@K, Precision@K, mAP@10, NDCG@10, and confidence intervals. Its README distinguishes earlier baseline results from newer experiments that are still awaiting Colab GPU execution.
-
-**Implementation status and limitations:** The current local dataset is restricted to the Boots/Ankle category. The newer GPU training and export experiments remain pending, and the repository documents a Windows FAISS compatibility issue with a NumPy fallback.
-
-**Technologies:** Python, PyTorch, Torchvision, ResNet50, FastAPI, FAISS, NumPy, React, Pytest.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ AdaptGuard AI</h3>
+      <p><b>Drift-Aware Adaptive Fraud Detection</b></p>
+      <p>Investigates selective model adaptation for fraud detection under changing transaction distributions and delayed labels.</p>
+      <ul>
+        <li>Three-channel drift and performance monitoring</li>
+        <li>PSI, KS, MMD, ADWIN, and Page-Hinkley</li>
+        <li>XGBoost champion–challenger evaluation</li>
+        <li>Promotion gates using PR-AUC, recall, FPR, and latency</li>
+      </ul>
+      <p><sub>Python · XGBoost · River · FastAPI · Streamlit · MLflow</sub></p>
+      <a href="https://github.com/Anish-IT-eng/AdaptGuard-AI-Drift-Aware-Adaptive-Fraud-Detection"><b>Explore repository →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 IndicRAG</h3>
+      <p><b>Evidence-Grounded Cross-Lingual QA</b></p>
+      <p>A local-first RAG application for asking questions about academic documents across multiple languages and scripts.</p>
+      <ul>
+        <li>English, Hindi, Romanized Hindi, and Hinglish</li>
+        <li>BM25 + multilingual dense retrieval + RRF</li>
+        <li>Local Qwen 2.5 3B inference through Ollama</li>
+        <li>Citation validation and deterministic abstention</li>
+      </ul>
+      <p><sub>Python · FastAPI · SQLite · Sentence Transformers · Ollama</sub></p>
+      <a href="https://github.com/Anish-IT-eng/IndicRAG"><b>Explore repository →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🖼️ VisualFind</h3>
+      <p><b>Deep-Learning-Based Visual Product Search</b></p>
+      <p>Explores image-based product retrieval using ResNet50 embeddings, metric learning, and similarity ranking.</p>
+      <ul>
+        <li>2,048-dimensional L2-normalized image embeddings</li>
+        <li>Triplet-loss experiments and product-aware data splitting</li>
+        <li>FAISS similarity search with a NumPy fallback</li>
+        <li>Retrieval evaluation using Recall@K, Precision@K, mAP@10, and NDCG@10</li>
+      </ul>
+      <p><sub>Python · PyTorch · ResNet50 · FastAPI · FAISS · React</sub></p>
+      <a href="https://github.com/Anish-IT-eng/Image-based-Product-Search"><b>Explore repository →</b></a>
+      <p><sub>Current documented scope: Boots/Ankle dataset category; newer GPU experiments remain pending.</sub></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Technical Skills
+## 🧰 Technical Skills
 
-| Category | Technologies and areas |
-|---|---|
-| Programming Languages | Python, Java, SQL |
-| Machine Learning | Classification, model evaluation, feature engineering, drift monitoring |
-| Deep Learning | Neural networks, CNNs, ResNet50, metric learning |
-| Natural Language Processing | Multilingual embeddings, text retrieval, query processing |
-| Generative AI and LLMs | Local LLM inference, Ollama, Qwen 2.5 |
-| Retrieval-Augmented Generation | Hybrid retrieval, BM25, dense retrieval, RRF, citation grounding |
-| Databases | SQLite |
-| Frameworks and Libraries | FastAPI, scikit-learn, XGBoost, PyTorch, Sentence Transformers, Streamlit |
-| Developer Tools | Git, GitHub, Pytest, MLflow |
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
+</p>
+
+**AI / ML**
+
+<p>
+  <img src="https://img.shields.io/badge/Machine%20Learning-2563EB?style=flat-square" alt="Machine Learning">
+  <img src="https://img.shields.io/badge/Deep%20Learning-7C3AED?style=flat-square" alt="Deep Learning">
+  <img src="https://img.shields.io/badge/NLP-0F766E?style=flat-square" alt="NLP">
+  <img src="https://img.shields.io/badge/Generative%20AI-9333EA?style=flat-square" alt="Generative AI">
+  <img src="https://img.shields.io/badge/RAG-0891B2?style=flat-square" alt="RAG">
+  <img src="https://img.shields.io/badge/LLM%20Applications-475569?style=flat-square" alt="LLM Applications">
+</p>
+
+**Frameworks & Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow">
+</p>
 
 ---
 
-## Education
+## 🎓 Education
 
-**Bachelor of Technology (B.Tech)**
-
-- Expected graduation: 2028
-- CGPA: 8.63
-- Current status: Student
+**Bachelor of Technology (B.Tech)** · Expected 2028  
+**CGPA:** 8.63
 
 ---
 
-## Engineering Interests
+## 📫 Let's Connect
 
-I am particularly interested in the engineering decisions that determine whether AI systems remain useful beyond an initial experiment: how models respond to changing data, how retrieval systems establish evidence, how generated answers are validated, and how evaluation can expose failure modes.
+I'm happy to connect with engineers, researchers, and students working on AI/ML, NLP, and LLM applications.
 
-My current exploration is concentrated on adaptive machine learning, multilingual NLP, reliable RAG architectures, and practical LLM applications.
+- **LinkedIn:** [linkedin.com/in/anishnadendla](https://linkedin.com/in/anishnadendla/)
+- **GitHub:** [github.com/Anish-IT-eng](https://github.com/Anish-IT-eng)
 
----
-
-## Connect
-
-I welcome meaningful discussions about machine learning research, AI engineering, technical collaboration, and early-career opportunities.
-
-- **GitHub:** [Anish-IT-eng](https://github.com/Anish-IT-eng)
-- **LinkedIn:** [Anish Nadendla](https://linkedin.com/in/anishnadendla/)
-
-*Building AI systems with an emphasis on evidence, evaluation, and engineering reliability.*
+<p align="center"><i>Building, evaluating, and improving intelligent systems — one project at a time.</i></p>
