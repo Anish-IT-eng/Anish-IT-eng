@@ -1,129 +1,134 @@
-<!-- Profile README for github.com/Anish-IT-eng -->
+<!--
+  ANISH NADENDLA · GitHub profile
+  Focus: applied ML systems, cross-lingual retrieval, visual search.
+-->
 
 <div align="center">
-
-# Anish Nadendla
-
-### AI/ML Engineering · NLP · Generative AI · Retrieval Systems
-
-**Building practical machine-learning systems with an emphasis on evaluation, evidence, and reliability.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-Anish--IT--eng-181717?style=for-the-badge&logo=github)](https://github.com/Anish-IT-eng)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/anishnadendla/)
-![Graduation](https://img.shields.io/badge/B.Tech-2028-6C5CE7?style=for-the-badge)
-
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:101827,48:172B4D,100:245B68&text=ANISH%20NADENDLA&fontColor=F4F7FB&fontSize=48&fontAlignY=42&desc=APPLIED%20AI%20%2F%20MACHINE%20LEARNING%20%E2%80%94%20NLP%20%E2%80%94%20RETRIEVAL%20SYSTEMS&descAlignY=66&descSize=13&animation=fadeIn"
+    width="100%"
+    alt="Anish Nadendla — Applied AI and Machine Learning"
+  />
+  <br/>
+  <a href="https://linkedin.com/in/anishnadendla/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/Anish-IT-eng"><img src="https://img.shields.io/badge/GITHUB-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+  <img src="https://img.shields.io/badge/B.TECH-CLASS%20OF%202028-315C70?style=flat-square" alt="B.Tech graduating 2028"/>
 </div>
+
+<br/>
+
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <h2>Engineering, with evidence.</h2>
+      I am a B.Tech student graduating in 2028, building AI/ML projects around a practical question: <strong>how do we make model-driven systems useful, measurable, and dependable?</strong>
+      <br/><br/>
+      My work spans adaptive fraud detection, cross-lingual document question answering, and image-based product retrieval. I focus on the engineering behind the model: data flow, retrieval strategy, evaluation design, safeguards, and reproducibility.
+    </td>
+    <td width="38%" valign="top">
+      <h3>AT A GLANCE</h3>
+      <strong>01</strong> &nbsp; Adaptive ML<br/>
+      <strong>02</strong> &nbsp; NLP &amp; RAG<br/>
+      <strong>03</strong> &nbsp; Visual Retrieval<br/><br/>
+      <strong>Education</strong><br/>
+      B.Tech · 2028<br/>
+      CGPA · 8.63
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Engineering profile
+## Selected work
 
-I am a **B.Tech student graduating in 2028**, focused on designing, implementing, and evaluating AI/ML applications. My work explores three connected areas:
-
-- **Adaptive machine learning** — monitoring changing data, delayed feedback, and controlled model updates.
-- **Retrieval and language systems** — grounding generated answers in source documents across multiple language forms.
-- **Visual search** — learning image representations and retrieving visually similar products.
-
-I value clear experimental methodology, reproducible workflows, and honest reporting of system capabilities and limitations.
-
-## Featured engineering work
+*Three projects. Three different system problems. One consistent focus on measurable engineering.*
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### [01 · AdaptGuard AI](https://github.com/Anish-IT-eng/AdaptGuard-AI-Drift-Aware-Adaptive-Fraud-Detection)
-
-**Drift-aware fraud detection under changing transaction distributions**
-
-Investigates when a fraud-detection model should adapt as transaction patterns evolve and labels arrive late.
-
-- Drift signals using PSI, KS, MMD, ADWIN, and Page-Hinkley.
-- Champion–Challenger evaluation with promotion gates.
-- Selective adaptation and rollback-oriented safeguards.
-
-Python · XGBoost · River · MLflow · FastAPI
-
-</td>
-<td width="50%" valign="top">
-
-### [02 · IndicRAG](https://github.com/Anish-IT-eng/IndicRAG)
-
-**Evidence-grounded question answering for academic documents**
-
-A local-first document QA system designed for English, Hindi, Romanized Hindi, and Hinglish queries.
-
-- Hybrid BM25 and dense retrieval.
-- Reciprocal Rank Fusion and reranking.
-- Citation validation, claim grounding, and evidence-aware abstention.
-- Local model inference through Ollama.
-
-Python · RAG · Sentence Transformers · Ollama · SQLite
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [03 · VisualFind](https://github.com/Anish-IT-eng/Image-based-Product-Search)
-
-**Image-based visual product retrieval**
-
-Finds visually similar footwear products by comparing learned image representations.
-
-- ResNet50-based 2,048-dimensional embeddings.
-- Triplet-loss representation learning.
-- FAISS similarity search with a NumPy fallback.
-
-Python · PyTorch · ResNet50 · FAISS · FastAPI
-
-</td>
-<td width="50%" valign="top">
-
-### What connects these projects?
-
-**Reliable applied AI**
-
-Across these projects, I am interested in more than model output alone:
-
-- How should system quality be measured?
-- How can results be traced to evidence?
-- What happens when data or inputs change?
-- How can experiments be reproduced and limitations made explicit?
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Anish-IT-eng/AdaptGuard-AI-Drift-Aware-Adaptive-Fraud-Detection"><strong>01 / ADAPTG UARD AI ↗</strong></a>
+      <h3>When transaction behaviour changes, when should a model adapt?</h3>
+      A drift-aware fraud-detection research system built around delayed labels and selective model updates.
+      <br/><br/>
+      <strong>System design</strong>
+      <ul>
+        <li>Three monitoring channels: data, prediction, and delayed-label performance drift.</li>
+        <li>PSI, KS, MMD, ADWIN, and Page-Hinkley signals.</li>
+        <li>Champion–Challenger validation, promotion gates, model registry, and rollback workflow.</li>
+      </ul>
+      <sub>PYTHON · XGBOOST · RIVER · FASTAPI · STREAMLIT · MLFLOW</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Anish-IT-eng/IndicRAG"><strong>02 / INDICRAG ↗</strong></a>
+      <h3>Can an answer stay tied to the document that supports it?</h3>
+      A local-first, cross-lingual RAG application for academic PDFs and institutional documents.
+      <br/><br/>
+      <strong>System design</strong>
+      <ul>
+        <li>English, Devanagari Hindi, Romanized Hindi, and Hinglish query handling.</li>
+        <li>BM25 + multilingual dense retrieval, Reciprocal Rank Fusion, and adaptive reranking.</li>
+        <li>Bounded multi-hop retrieval, citation checks, claim grounding, and abstention.</li>
+      </ul>
+      <sub>PYTHON · FASTAPI · SENTENCE TRANSFORMERS · OLLAMA · SQLITE</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Anish-IT-eng/Image-based-Product-Search"><strong>03 / VISUALFIND ↗</strong></a>
+      <h3>Find products by visual similarity, not just keywords.</h3>
+      An image-based footwear retrieval system using learned image embeddings and vector similarity search.
+      <br/><br/>
+      <strong>System design</strong>
+      <ul>
+        <li>ResNet50 feature extraction into 2,048-dimensional L2-normalized embeddings.</li>
+        <li>Triplet-loss metric learning and product-aware grouped dataset splits.</li>
+        <li>FAISS retrieval with an exact NumPy fallback.</li>
+      </ul>
+      <sub>PYTHON · PYTORCH · RESNET50 · FASTAPI · FAISS · REACT</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>My engineering lens</h3>
+      <p><strong>Measure before claiming.</strong><br/>Evaluation should explain what a system does well, where it fails, and what the result actually means.</p>
+      <p><strong>Design for failure paths.</strong><br/>Fallbacks, abstention, validation gates, and rollback are part of the system—not afterthoughts.</p>
+      <p><strong>Make work reproducible.</strong><br/>Clear setup instructions, traceable artifacts, and explicit limitations matter as much as a demo.</p>
+    </td>
+  </tr>
 </table>
 
-## Technical toolkit
+---
 
-| Area | Technologies and concepts |
-|---|---|
-| **Programming** | Python · Java · SQL |
-| **Machine learning** | Scikit-learn · XGBoost · model evaluation · data preprocessing |
-| **Deep learning** | PyTorch · ResNet50 · representation learning · metric learning |
-| **NLP & GenAI** | NLP · LLM applications · RAG · hybrid retrieval · citation grounding |
-| **Engineering** | FastAPI · Streamlit · SQLite · MLflow · Ollama · Git |
+## Technical range
 
-## Current learning direction
+<table>
+  <tr>
+    <td width="25%"><strong>LANGUAGES</strong></td>
+    <td>Python · Java · SQL</td>
+  </tr>
+  <tr>
+    <td><strong>ML / DL</strong></td>
+    <td>Scikit-learn · XGBoost · PyTorch · ResNet50 · metric learning · model evaluation</td>
+  </tr>
+  <tr>
+    <td><strong>LANGUAGE AI</strong></td>
+    <td>NLP · LLM applications · RAG · hybrid retrieval · reranking · citation grounding</td>
+  </tr>
+  <tr>
+    <td><strong>BUILD / OPERATE</strong></td>
+    <td>FastAPI · Streamlit · SQLite · MLflow · Ollama · Git</td>
+  </tr>
+</table>
 
-- Reliable and adaptive machine-learning systems
-- Cross-lingual information retrieval and evidence-grounded generation
-- Evaluation methodology for retrieval and LLM applications
-- Reproducible ML experimentation and backend engineering
+## Beyond the model
 
-## Education
+Current learning direction: **ML reliability · cross-lingual retrieval · evaluation of LLM applications · reproducible experimentation.**
 
-**Bachelor of Technology (B.Tech)** · Expected 2028  
-CGPA: **8.63**
-
-## Connect
+---
 
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anish_Nadendla-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/anishnadendla/)
-[![GitHub](https://img.shields.io/badge/GitHub-Anish--IT--eng-181717?style=flat-square&logo=github)](https://github.com/Anish-IT-eng)
-
-*Open to learning, engineering collaboration, and relevant AI/ML opportunities.*
-
+  <h3>LET'S CONNECT</h3>
+  <a href="https://linkedin.com/in/anishnadendla/">LinkedIn ↗</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/Anish-IT-eng">GitHub ↗</a>
+  <br/><br/>
+  <sub>Building carefully. Measuring honestly. Improving continuously.</sub>
 </div>
